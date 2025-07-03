@@ -36,13 +36,13 @@
 # Campos requeridos en la lista de SharePoint
 ### La lista debe contener al menos los siguientes campos:
 
-Title (Título del comentario)
-Comment (Texto del comentario)
-CreatedBy (Usuario que registró)
-Created (Fecha de registro)
-Sentiment (Resultado de análisis de sentimiento por Azure AI Language)
-KeyPhrases (Frases clave extraídas por Azure AI Language)
-(Opcional) Otros campos personalizados según necesidades del proyecto
+* Title (Título del comentario)
+* Comment (Texto del comentario)
+* CreatedBy (Usuario que registró)
+* Created (Fecha de registro)
+* Sentiment (Resultado de análisis de sentimiento por Azure AI Language)
+* KeyPhrases (Frases clave extraídas por Azure AI Language)
+* (Opcional) Otros campos personalizados según necesidades del proyecto
 
 # Bilingüismo
 ### Todo el WebPart, incluidos textos, panel de propiedades y descripciones de gráficos, está disponible en español e inglés.
