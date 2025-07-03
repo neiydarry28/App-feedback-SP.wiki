@@ -17,11 +17,12 @@
 
 * Los usuarios pueden enviar comentarios a una lista de SharePoint mediante un formulario integrado en el WebPart.
 * Un flujo de Power Automate se activa automáticamente al registrar un nuevo comentario en la lista.
-* El flujo utiliza Azure Cognitive Services (Azure AI Language) para:
+## El flujo utiliza Azure Cognitive Services (Azure AI Language) para:
 * Analizar el sentimiento del comentario (positivo, negativo, neutral, mixto).
 * Extraer frases clave (Key Phrase Extraction) del comentario.
 * El flujo actualiza el registro en la lista de SharePoint con los resultados de IA.
 * El WebPart consulta la lista y muestra los comentarios, sentimientos y frases clave, permitiendo análisis visuales y filtrado.
+
 ![](https://github.com/neiydarry28/App-feedback-SP/blob/main/app2.png)
 ![](https://github.com/neiydarry28/App-feedback-SP/blob/main/app3.png)
 ![](https://github.com/neiydarry28/App-feedback-SP/blob/main/app4.png)
