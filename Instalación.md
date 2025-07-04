@@ -55,10 +55,13 @@ Y configure las dos variables de entorno para el sitio de SharePoint donde tiene
 ![image](https://github.com/user-attachments/assets/5973a4cc-9778-4392-a573-6366871e4b9c)
 
 # Paso 7:
-Valide los permisos de los usuario en SharePoint y en la lista de SharePoint, los usuario que registran comentario deben tener permisos sobre la lista de SharePoint.
-Pruebe registrando comentarios desde el WebPart.
+### Valide los permisos de los usuario en SharePoint y en la lista de SharePoint, los usuario que registran comentario deben tener permisos sobre la lista de SharePoint.
+
+### Pruebe registrando comentarios desde el WebPart.
 ![image](https://github.com/user-attachments/assets/f243e153-30d5-45d4-8af4-c4d4e80a05df)
-Valide que el flujo de Power Automate funciona correctamente.
+
+### Valide que el flujo de Power Automate funciona correctamente.
+
 ![image](https://github.com/user-attachments/assets/cc93a9ec-be00-4b93-b58d-7a83f1dc0912)
 
 
