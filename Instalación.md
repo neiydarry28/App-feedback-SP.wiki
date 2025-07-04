@@ -20,7 +20,7 @@ La comprobación de pertenencia al grupo es robusta y compara el loginName del u
 ![image](https://github.com/user-attachments/assets/c0d7fd23-4548-4a25-909b-98be20adcf85)
 
 # Paso 3
-### Instale el webpart en su SharePoint Online
+Instale el webpart en su SharePoint Online
 El empaquetado .zip debe descomprimirlo y obtendrá "app-feedback-v1.sppkg" que finalmente debe instalar.
 [Descargar aquí empaquetado SharePoint](https://github.com/neiydarry28/App-feedback-SP/blob/main/app-feedback-v1.zip)
 
@@ -31,14 +31,18 @@ El empaquetado .zip debe descomprimirlo y obtendrá "app-feedback-v1.sppkg" que 
 ![image](https://github.com/user-attachments/assets/43627aeb-2a0b-404f-8568-33529849308b)
 
 # Paso 4
-### Instale el WebPart e indique las propiedades para su buen funcionamiento, estas propiedades son obligatorias, los campos claves son nombre de lista y nombre de grupo.
+Instale el WebPart e indique las propiedades para su buen funcionamiento, estas propiedades son obligatorias, los campos claves son nombre de lista y nombre de grupo.
 ![image](https://github.com/user-attachments/assets/ef234d9e-6e27-4d10-bf1f-07a8b9e7c978)
 
-Paso 5
-Desde Azure configure el servicio de AI Lenguage, luego cree una conexion en Power Platform, esta conexion sera utilizada en el flujo de Power Automate.
+# Paso 5
+Desde Azure configure el servicio de **AI Lenguage**, luego cree una conexion en Power Platform, esta conexion sera utilizada en el flujo de Power Automate.
 ![image](https://github.com/user-attachments/assets/ae97b0ce-06b8-4da1-89fd-a7083b171c4c)
 
 ![image](https://github.com/user-attachments/assets/85433040-09c4-4742-ac98-a166becdf436)
 
+Paso 6
+Descargue el .zip de la solución Power Platform, en esta solución se encuentra el flujo de Power Automate que se conecta con el servicio congnitivo de Azure. 
+[Presione aquí para descargar Solución Power Platform](https://github.com/neiydarry28/App-feedback-SP/blob/main/AppFeedbackWebPart_1_0_0_1.zip)
 
+Esta solución usted debe importar en su entorno de Power Platform donde creo la conexión de AI.
 
