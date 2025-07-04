@@ -19,8 +19,8 @@ La comprobación de pertenencia al grupo es robusta y compara el loginName del u
 **Agregue en el grupo las personas que tendrán a Acceso adicional a "Consultar Comentarios" y "Dashboard".**
 ![image](https://github.com/user-attachments/assets/c0d7fd23-4548-4a25-909b-98be20adcf85)
 
-#Paso 3
-Instale el webpart en su SharePoint Online
+# Paso 3
+### Instale el webpart en su SharePoint Online
 [Pasos de instalación de Aplicación SharePoint - Material ofical Micrsoft](https://learn.microsoft.com/es-es/sharepoint/dev/spfx/web-parts/get-started/serve-your-web-part-in-a-sharepoint-page#add-the-helloworld-web-part-to-modern-page)
 
 ![image](https://github.com/user-attachments/assets/43627aeb-2a0b-404f-8568-33529849308b)
