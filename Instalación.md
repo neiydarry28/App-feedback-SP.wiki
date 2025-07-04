@@ -23,6 +23,9 @@ La comprobación de pertenencia al grupo es robusta y compara el loginName del u
 ### Instale el webpart en su SharePoint Online
 El empaquetado .zip debe descomprimirlo y obtendrá "app-feedback-v1.sppkg" que finalmente debe instalar.
 [Descargar aquí empaquetado SharePoint](https://github.com/neiydarry28/App-feedback-SP/blob/main/app-feedback-v1.zip)
+
+***
+
 [Pasos de instalación de Aplicación SharePoint - Material oficial Microsoft](https://learn.microsoft.com/es-es/sharepoint/dev/spfx/web-parts/get-started/serve-your-web-part-in-a-sharepoint-page#add-the-helloworld-web-part-to-modern-page)
 
 ![image](https://github.com/user-attachments/assets/43627aeb-2a0b-404f-8568-33529849308b)
