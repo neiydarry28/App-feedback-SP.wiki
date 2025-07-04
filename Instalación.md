@@ -40,7 +40,7 @@ Desde Azure configure el servicio de **AI Lenguage**, luego cree una conexion en
 
 ![image](https://github.com/user-attachments/assets/85433040-09c4-4742-ac98-a166becdf436)
 
-Paso 6
+# Paso 6
 Descargue el .zip de la solución Power Platform, en esta solución se encuentra el flujo de Power Automate que se conecta con el servicio congnitivo de Azure. 
 [Presione aquí para descargar Solución Power Platform](https://github.com/neiydarry28/App-feedback-SP/blob/main/AppFeedbackWebPart_1_0_0_1.zip)
 
