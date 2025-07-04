@@ -44,5 +44,16 @@ Desde Azure configure el servicio de **AI Lenguage**, luego cree una conexion en
 Descargue el .zip de la solución Power Platform, en esta solución se encuentra el flujo de Power Automate que se conecta con el servicio congnitivo de Azure. 
 [Presione aquí para descargar Solución Power Platform](https://github.com/neiydarry28/App-feedback-SP/blob/main/AppFeedbackWebPart_1_0_0_1.zip)
 
-Esta solución usted debe importar en su entorno de Power Platform donde creo la conexión de AI.
+* Esta solución usted debe importar en su entorno de Power Platform donde creo la conexión de AI.
+* Luego de ser importada, usted podrá ver todos los elementos de la solución
+![image](https://github.com/user-attachments/assets/7c1ce4cb-b106-498c-82ec-018e5aae7a07)
+Configure las referencias de conexión
+![image](https://github.com/user-attachments/assets/ab1a0ec2-26cb-4834-9199-8a03c184e52d)
+
+Y configure las dos variables de entorno para el sitio de SharePoint donde tiene instalado el webpart y la lista de sharepoint donde se registran los comentarios.Estas variables son utilizadas por el flujo de Power Automate.
+
+![image](https://github.com/user-attachments/assets/5973a4cc-9778-4392-a573-6366871e4b9c)
+
+Valide los permisos de los usuario en SharePoint y en la lista de SharePoint, los usuario que registran comentario deben tener permisos sobre la lista de SharePoint.
+
 
